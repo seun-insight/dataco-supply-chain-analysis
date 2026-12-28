@@ -16,6 +16,8 @@
   - **Standard Class:** 지연율 **38.1%** (예정 4.0일 vs 실제 평균 3.996일)
 - 결론: Second Class와 Standard Class의 실제 배송일이 거의 같아, **비현실적인 예정 배송일(SLA) 설정**이 배송 지연의 핵심 원인
 
+![Promised vs Actual Shipping Days by Shipping Mode](01_sla_gap.png)
+
 ## Baseline Modeling (RandomForest · 데이터 누수 제거)
 - 제외 컬럼: `Delivery Status`, `Days for shipping (real)` 등 사후 정보 제거
 - 분할: Train 144,415 / Test 36,104 (80:20, Stratified, 90 encoded features)
