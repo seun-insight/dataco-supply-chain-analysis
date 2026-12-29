@@ -147,7 +147,7 @@
 ├── 03_order_hour_cutoff.png
 ├── 04_sla_simulation.png
 ├── README.md
-└── .gitignore                 # *.csv
+└── .gitignore                 # *.csv, .DS_Store
 ```
 
 ## 8. 재현 방법 (How to Reproduce)
